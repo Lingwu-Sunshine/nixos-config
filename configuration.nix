@@ -150,8 +150,8 @@
     yt-dlp
     mpv
     unar
-    v2ray
-    v2raya
+   #  v2ray
+   #  v2raya
 
 
     wmctrl
