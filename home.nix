@@ -20,8 +20,6 @@
      jupyterlab
      seaborn
      xlib
-     tld
-     lxml
      epc
      sexpdata
      six
@@ -30,8 +28,6 @@
      pyqt6-sip
      pyqt6-webengine
      qrcode
-     pymupdf
-     libreoffice
      python-lsp-server
    ]))
 

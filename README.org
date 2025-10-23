@@ -1,0 +1,29 @@
+#+title:  ~Nixos~ 系统个人配置
+#+startup: latexpreview
+#+OPTIONS: ^:{}, _:{}
+#+date: 2025年10月23日
+#+author: 灵灵
+
+* 使用方法
+#+begin_src shell
+  sudo mv /etc/nixos /etc/nixos.bak # 备份原来的配置
+
+  sudo ln -s ~/nixos-config/ /etc/nixos
+#+end_src
+然后就可以在 ~~/nixos-config~ 目录下使用 ~Git~ 管理配置了，配置使用普通的用户级别权限即可，不要求 ~owner~ 为 ~root~ .
+
+#+begin_src shell
+  sudo mv /etc/nixos /etc/nixos.bak  # 备份原来的配置
+
+  cd ~/nixos-config
+
+  # 通过 --flake .#my-nixos 参数指定使用当前文件夹的 flake.nix，
+  # 使用的 nixosConfiguraitons 名称为 my-nixos
+  sudo nixos-rebuild switch --flake .#my-nixos
+#+end_src
+
+
+* 配置
+
+* 参考链接
+1. https://nixos-and-flakes.thiscute.world/zh/nixos-with-flakes/other-useful-tips
